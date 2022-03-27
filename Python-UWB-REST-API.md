@@ -1,9 +1,6 @@
 # Ranging Network
 Ranging UWB nodes has never been that easy with simple python function call that returns when the ranging is done with the measure value
 
-![image](https://user-images.githubusercontent.com/1510763/160271120-27a79717-8a19-47f8-bd70-6e4584a434be.png)
-
-
 https://github.com/HomeSmartMesh/mesh_position/blob/2ae3bb1a9bc863c36bd85546287c57df64a1b6cc/py_serial/meshposition.py#L182
 
 ```python
